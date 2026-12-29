@@ -10,9 +10,9 @@ This Holiday we had a full schedule of family gatherings and activities.  Could 
 A cool feature that we didn't show is the abilitiy of the Meshtastic App software to send a label to a nearby bluetooth label printer.
 
 In this video, 
-    • Demonstrate the Meshtastic (Android) App; while next to one of the Meshtastic Devices.
-    • Briefly describe the major components.
-    • Briefly describe the assembly process and issues we overcame.
+ - Demonstrate the Meshtastic (Android) App; while next to one of the Meshtastic Devices.
+ - Briefly describe the major components.
+ - Briefly describe the assembly process and issues we overcame.
 
 There is no code for this video. We do list the online sites for the Meshtastic device and the 3D Printed Case.
 
